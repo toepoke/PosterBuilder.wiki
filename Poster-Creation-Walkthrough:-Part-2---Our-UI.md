@@ -121,4 +121,4 @@ We have to encode the contents of the special offer to protect our webserver fro
  </tr>
 </table>
 
-
+In the final [[final section|Part 3]] we'll look at how this request is processed by the web server to finally render our voucher.
