@@ -71,6 +71,14 @@ It's quite long, so we'll break it down into it's constituent parts (i.e. break 
  </tr>
 
  <tr>
+  <td>URL</td>
+  <td>PosterHandler.ashx?</td>
+  <td>
+    The <strong>PosterHandler.ashx</strong> URL forms the page request back to the webserver.  In [[part 3|Poster-Creation-Walkthrough:-Part-3----Rendering]] we'll see how this results in our final image.
+  </td>
+ </tr>
+
+ <tr>
   <td>posterId</td>
   <td>3</td>
   <td>This is simply an indicator to the server which example is being served up.  <strong>1</strong> being the text example, <strong>2</strong> the map example and finally <strong>3</strong> the voucher (i.e. the one we're interested in).</td>
