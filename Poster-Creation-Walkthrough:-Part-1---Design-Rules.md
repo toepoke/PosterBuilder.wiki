@@ -1,4 +1,3 @@
-
 In this walk-though we'll be looking at the **ExampleVoucher** which you should find in the solution (within the **PosterDesigns** project).  This is in the **ExampleVoucher** file/class.
 
 The sample creates a special offer voucher for an imaginary football venue for 5-a-side.  The premise being that the user has been booking a pitch at the venue for **X** years.  The is what the resulting voucher looks like:
@@ -116,7 +115,16 @@ We won't repeat the part we've already covered above (see more on the **Generate
 
 The **.Version(4)** call tells our [API](http://en.wikipedia.org/wiki/Application_programming_interface) what [version](http://en.wikipedia.org/wiki/QR_code#Data_capacity) QR code to output.  Here we're using version **4** which outputs an image **33x33** pixels in size.  As we have our scaling set to **2**, we should get an image of **66x66* in size on our voucher.
 
+### Adding the rules
 
+Finally at the bottom of the **RegisterAreasOfInterest** method we add all the rules (the **Caption** and **QRCode** objects above) we've defined:
+
+   this.AreasOfInterest.Add(hello);
+   this.AreasOfInterest.Add(noticedYourBithday);
+   this.AreasOfInterest.Add(offer);
+   this.AreasOfInterest.Add(qrCode);
+
+The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[Poster-Creation-Walkthough:-Part-2---Rendering]].
 
 
 
