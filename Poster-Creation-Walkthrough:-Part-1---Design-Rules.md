@@ -89,11 +89,11 @@ Next up we get to the part where we start adding our *rules* for drawing on our 
         new Caption(base.GDI, "#hello", "Hi " + this.OfferFor + ",")
         .TopLeft(5, 65);
 
-This simply draws the *Hi Fred,* greeting on our voucher.  The **new Caption** part creates a new text asset for drawing text on an image (see [[Code overview]] for more types of asset).
+This simply draws the *Hi Fred,* greeting on our voucher.  The **new Caption** part creates a new text asset for drawing text on an image (see [[the code overview|Code overview]] for more types of asset).
 
 The *base.GDI* tells the **Caption** class what object to use for drawing the caption (the **GDI** is a property of the **Builder** class which is used for drawing on your template).
 
-The **#hello** gives an identifier to the **Caption** we're adding onto the template.  This is not required, however can prove useful when trying to place where your **Caption** will appear on your template (see the info on **DrawGuides** in [[Code overview]] for further details).
+The **#hello** gives an identifier to the **Caption** we're adding onto the template.  This is not required, however can prove useful when trying to place where your **Caption** will appear on your template (see the info on **DrawGuides** in [code overview|[Code overview]] for further details).
 
 Naturally the **"Hi " + this.OfferFor + ","** call sets the **Hi Fred,** text on the voucher.
 
@@ -124,14 +124,4 @@ Finally at the bottom of the **RegisterAreasOfInterest** method we add all the r
    this.AreasOfInterest.Add(offer);
    this.AreasOfInterest.Add(qrCode);
 
-The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [Poster-Creation-Walkthough:-Part-2---Rendering][render our image].
-
-
-
-
-
-
-
-
-
-
+The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[rendering our image|Poster-Creation-Walkthough:-Part-2---Rendering]].
