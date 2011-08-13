@@ -8,13 +8,39 @@ The full classes (minus some helpers) are as follows:
 
 <a href="https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/full/class-diagram.png?w=517acc14"><img src="https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/small/class-diagram.png?w=9baf0e62"></a>
 
-## Builder
+## Builder namespace
+
+### Builder class
 
 The **Builder** class for storing and applying the drawing *rules* (for want of a better word) like *draw this text here* and *add QR code here*, etc.
 
 This is an *abstract* class insofar you implement a class which inherits from the **Builder** class.  You then override the **RegisterAreasOfInterest** method to defines your *rules*.
 
 At some point you would then call the **Render** method which return an image with your *rules* applied (see [[Walking through creating your own poster]] for more details on where all this integration is applied).
+
+### ImgFormat class
+
+The **ImgFormat** class acts as a subset of the [.NET GDI Image](http://msdn.microsoft.com/en-us/library/system.drawing.imaging.imageformat.aspx) class.  The GDI version supports a whole range of image types, but we're only interested in some of them.  
+
+The images types that are available by the builder are held in the **SupportedTypes** enum and are as follows:
+
+- Bitmap
+- Gif
+- Jpeg
+- Png
+
+Each has their own [advantages and disadvantages](http://en.wikipedia.org/wiki/Graphics_file_format).
+
+### Typeface class
+
+The **Typeface** class is used for defining *rules* around how text should be displayed on a template.  The following properties area available.
+
+- FontName : The font to be used, e.g. "Arial", "Times New Roman", etc.
+- FontSize : The size the font should be displayed in on your template.
+- FontStyle : Additional styles to add, e.g. bold, underline, etc.
+- FontColour : The colour to draw your text in, this is hex value, #00ff00 for instance
+
+For obvious reasons the **Typeface** class is only used by the **Caption** asset (see below for more details).
 
 ## Assets namespace
 
