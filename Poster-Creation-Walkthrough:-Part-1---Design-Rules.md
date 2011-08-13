@@ -25,7 +25,7 @@ Next is the constructor which has the following code:
 
 The constructor is invoked when we create a new **ExampleVoucher** object and takes a **templateFilename** parameter which tells the class where your template image lives.  The **templateFilename** naturally is the image we'll be drawing on to create our poster, it acts as a starting point.
 
-When supplying the **templateFilename** parameter this will be a location on your filesystem.  If you're using ASP.NET you may need to use the [Server.MapPath](http://msdn.microsoft.com/en-us/library/ms524632(v=vs.90).aspx) call to get the actual location of your template.
+When supplying the **templateFilename** parameter this will be a location on your filesystem.  If you're using ASP.NET you may need to use the **Server.MapPath** call to get the actual location of your template.
 
 ## Properties
 
