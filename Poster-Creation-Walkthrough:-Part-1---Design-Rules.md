@@ -124,7 +124,7 @@ Finally at the bottom of the **RegisterAreasOfInterest** method we add all the r
    this.AreasOfInterest.Add(offer);
    this.AreasOfInterest.Add(qrCode);
 
-The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[Poster-Creation-Walkthough:-Part-2---Rendering]].
+The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [Poster-Creation-Walkthough:-Part-2---Rendering][render our image].
 
 
 
