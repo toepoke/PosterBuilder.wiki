@@ -126,8 +126,6 @@ Finally at the bottom of the **RegisterAreasOfInterest** method we add all the r
     this.AreasOfInterest.Add(offer);
     this.AreasOfInterest.Add(qrCode);
 
-The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[rendering our image|Poster-Creation-Walkthrough:-Part-2---Our-UI]].
-
 ### GenerateQRCodeData method
 
 Earlier we outlined that the text in the QR code image was a little strange as it decodes to **ynX1nU**. The rational behind this is that you don't want to put something in plain text, e.g. **"Here's a 50% voucher for Fred"** as it would be quite straightforward for someone to build their own QR code to print out.
@@ -157,3 +155,4 @@ There is a small risk we could end with a second person having the same voucher 
 
 One final point to note is that the **QRCodeData** property is set with the code we have generated.  This is so your web application can save the generated code to a database (or some other persistent storage).  Remember the code will change each time it's generated and we need to know what was generated for when the voucher is presented at the venue (so we can verify we generated the voucher and it wasn't drawn by someone being naughty).
 
+The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[rendering our image|Poster-Creation-Walkthrough:-Part-2---Our-UI]].
