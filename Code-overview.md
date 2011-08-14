@@ -16,7 +16,7 @@ The **Builder** class for storing and applying the drawing *rules* (for want of 
 
 This is an *abstract* class insofar you implement a class which inherits from the **Builder** class.  You then override the **RegisterAreasOfInterest** method to defines your *rules*.
 
-At some point you would then call the **Render** method which return an image with your *rules* applied (see [[Walking through creating your own poster]] for more details on where all this integration is applied).
+At some point you would then call the **Render** method which return an image with your *rules* applied (see [[Walking through creating your own poster|Poster-Creation-Walkthrough:-Part-1---Design-Rules]] for more details on where all this integration is applied).
 
 ### ImgFormat class
 
