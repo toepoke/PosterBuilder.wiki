@@ -6,7 +6,7 @@ If you're only interested in creating your own poster, I suggest you look at the
 
 The full classes (minus some helpers) are as follows:
 
-<a href="https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/full/class-diagram.png?w=517acc14"><img src="https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/small/class-diagram.png?w=9baf0e62"></a>
+<a href="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/full/class-diagram.png"><img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/class-diagram.png"></a>
 
 ## Builder namespace
 
