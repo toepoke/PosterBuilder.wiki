@@ -147,7 +147,7 @@ To prevent this from happening we apply what's know as a [hash function](http://
 
 Firstly we retrieve some semi-random piece of information which will force the content of our QR code to be unique (so if **Fred** downloads the same voucher multiple times, each QR code will be different).  
 
-Firstly **[1]** we're used the [DateTime.Ticks](http://msdn.microsoft.com/en-us/library/system.datetime.ticks.aspx) method, but you could employ your own algorithm.
+Here (**[1]**) we've used the [DateTime.Ticks](http://msdn.microsoft.com/en-us/library/system.datetime.ticks.aspx) method, but you could employ your own algorithm.
 
 Next **[2]** we concatenate the **Ticks** to the **OfferFor** text.  We then call a helper method (**[3]**) in the solution to create the funny **ynX1nU** code.  This helper method employs an [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash function, but again you could use a different one.
 
