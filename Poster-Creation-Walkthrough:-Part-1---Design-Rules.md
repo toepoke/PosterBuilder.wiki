@@ -3,7 +3,7 @@ In this walk-though we'll be looking at the **ExampleVoucher** which you should 
 The sample creates a special offer voucher for an imaginary football venue for 5-a-side.  The premise being that the user has been booking a pitch at the venue for **X** years.  The is what the resulting voucher looks like:
 
 <p align="center">
-  <img src="https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/large/voucher-example.png?w=30d903b3" title="Example voucher"/>
+  <img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/large/voucher-example.png" title="Example voucher"/>
 </p>
 
 # ExampleVoucher class
