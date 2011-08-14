@@ -49,6 +49,8 @@ Later we'll use this to build the text *"On Nov 12 it's your pitch birthday.  Yo
 
 The **QRCodeData** property will hold the string that is decoded from the [QR Code](http://en.wikipedia.org/wiki/QR_code) in the image.  If you have a [QR code reader application](http://en.wikipedia.org/wiki/Barcode_reader#Cell_phone_cameras) on your phone you can try and decode the image above yourself.  You should find it decodes to **ynX1nU**.  Why the strange string **ynX1nU**?  More on that later :)
 
+> Please note the we use the [QR Code Library](http://twit88.com/platform/projects/show/mt-qrcode) when building the QR Codes.
+
 ## Adding our template editing rules
 
 After the properties you will find the **RegisterAreasOfInterest** method:
