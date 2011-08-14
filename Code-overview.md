@@ -56,7 +56,7 @@ We'll look at each of these in turn.
 
 ### Position
 
-The **Position** class sits at the top of the hierarchy of *Assets* that can be used.  This simply stores where on the template image your rule should be implemented.  It's simple the X,Y coordinate from the top left of the template.  
+The **Position** class sits at the top of the hierarchy of *Assets* that can be used.  This simply stores where on the template image your rule should be implemented.  It's simply the X,Y coordinate from the top left of the template.  
 
 All other classes in the **Assets** namespace inherit from the **Position** class either directly or indirectly as everything needs to be placed at *some* location.
 
@@ -74,7 +74,7 @@ Again, you would not normally use the **Area** class for implementing a *rule*.
 
 The **Caption** class is used to output some text onto the template image.  The **Text** method is simply used to stipulate what text should be printed, with the **TopLeft** method saying where on image the **Caption** should appear.
 
-You can also specify how the text is displayed with the **Typeface** method (see below) to set the Font, colour and size.
+You can also specify how the text is displayed with the **Typeface** method (see above) to set the Font, colour and size.
 
 The **Caption** has two modes of operation.  The easiest method is to set the **TopLeft** and **Text** methods to say where the text will come out.  You can also set an **Area** through the **Rect** method.  This is only of use if you want to specify an area larger than the text you want to output because you want to align the text.
 
