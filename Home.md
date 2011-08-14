@@ -4,8 +4,8 @@ As an example I have a little website [toepoke.co.uk](http://toepoke.co.uk) for 
 
 Where Posterbuilder comes in is we take a template image with the site branding, logo, etc and add text and images that are appropriate to the end-user account, giving a personalised poster.  
 
-<table border="0" width="60%" style="style="float: right">
-<tr><td>
+<table border="0" width="60%">
+<tr><td align="middle">
   <a href="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/large/map-example-template.jpg">
     <img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/map-example-template.jpg"
       title="template image" />
