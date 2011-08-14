@@ -88,7 +88,7 @@ Next **[2]** we save the new [Bitmap](http://msdn.microsoft.com/en-us/library/sy
 
 Finally **[3]** we write the image in the memory stream to the response object.  We will now see the final image at the right hand side of our test page.
 
-![Final preview image](https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/large/final-preview.png?w=7428462a)
+![Final preview image](http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/large/final-preview.png)
 
 ## HttpHandler configuration
 
