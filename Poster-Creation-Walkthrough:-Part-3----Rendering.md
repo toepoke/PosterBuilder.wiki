@@ -66,7 +66,7 @@ We're nearing the end now, so we're starting to set-up the response that will be
 
     resp.AddHeader("Content-Disposition", "attachment;filename=" + filename);
 
-This next line tells the response to attach the given filename as an attachment.  This is only needed for when downloading the image using the **Download** button in the sample page.  For simplicity I've used the same function for the **Preview** and **Download** buttons.
+This next line tells the response to attach the given filename as an attachment.  This is only needed for downloading the image using the **Download** button on the sample page.  For simplicity I've used the same function for the **Preview** and **Download** buttons.
 
 > If you implement the **PosterBuilder** on your own site to build images inside your pages (rather than downloading) you will want to exclude the **Content-Disposition** header setting above.
 
@@ -84,7 +84,7 @@ If you recall from the [[RegisterAreasOfInterest method in part 1|Poster-Creatio
 
 We now get to the final part of the process.  First **[1]** we convert the requested output type to the [ImageFormat](http://msdn.microsoft.com/en-us/library/system.drawing.imaging.imageformat.aspx) expected by the .NET framework (remember we only support a subset of these).  
 
-Next **[2]** we save the new [Bitmap](http://msdn.microsoft.com/en-us/library/system.drawing.bitmap.aspx) to a [MemoryStream](http://msdn.microsoft.com/en-us/library/system.io.memorystream.aspx) which as the name suggests saves the modified template in memory.  This avoids us having to save the resulting image to the local disk, which is a) much quicker, and b) avoids us hitting any permission issues on the webserver (which can be particularly painful on a [shared host](http://en.wikipedia.org/wiki/Shared_web_hosting_service).
+Next **[2]** we save the new [Bitmap](http://msdn.microsoft.com/en-us/library/system.drawing.bitmap.aspx) to a [MemoryStream](http://msdn.microsoft.com/en-us/library/system.io.memorystream.aspx) which as the name suggests saves the modified template in memory.  This avoids us having to save the resulting image to the local disk, which is a) much quicker, and b) avoids us hitting any permission issues on the webserver (which can be particularly painful on a [shared host](http://en.wikipedia.org/wiki/Shared_web_hosting_service)).
 
 Finally **[3]** we write the image in the memory stream to the response object.  We will now see the final image at the right hand side of our test page.
 
