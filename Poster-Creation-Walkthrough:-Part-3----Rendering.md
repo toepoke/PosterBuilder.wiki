@@ -92,7 +92,7 @@ Finally **[3]** we write the image in the memory stream to the response object. 
 
 ## HttpHandler configuration
 
-We're still not quite done yet as at the moment our ASP.NET web application doesn't know **PosterHandler.ashx** is accepting any requests.  As you may have guessed we config this through the **web.config** file.  If you want to play along, open up the **web.config** file in our sample application.
+We're still not quite done yet as at the moment our ASP.NET web application doesn't know **PosterHandler.ashx** is accepting any requests.  As you may have guessed we specify this through the **web.config** file.  If you want to play along, open up the **web.config** file in our sample application.
 
     <system.web>
         <httpHandlers>
@@ -114,7 +114,7 @@ Near the top of the **web.config** file you will find the above definition, the 
   <td>type="web.PosterHandler, web"</td>  
   <td>
 <p>
-Finally the <strong>type</strong> parameter tells the webserver what code should be called when this request is made.  The first part (<strong>web.PosterHandler</strong>) specifies the namespace and class to be called, the second part (<strong>web</strong> the name of the assembly the code lives in (which is usually the same name as the web project, in our case <strong>web</strong>).
+Finally the <strong>type</strong> parameter tells the webserver what code should be called when this request is made.  The first part (<strong>web.PosterHandler</strong>) specifies the namespace and class to be called, the second part (<strong>web</strong> the name of the assembly the code lives in (which is usually the same name as the web project, in our case <strong>web</strong>)).
 </p>
 <p>
 Note that we don't have to mention a method or other entry point.  The entry point for a <a href="http://msdn.microsoft.com/en-us/library/5c67a8bd(v=VS.85).aspx">HttpHandler</a> is always the <strong>ProcessRequest</strong> method.
