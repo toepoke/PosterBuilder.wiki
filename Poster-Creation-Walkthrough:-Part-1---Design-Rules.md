@@ -65,11 +65,11 @@ The first part of the method tells what the default font properties should be.  
     Typeface.DEFAULT_HEX_COLOUR = "#A56BDB";
     Typeface.DEFAULT_FONT_SIZE = 11;
 
-Therefore the above in essence says *unless I say otherwise, use this font name*.  Keep in mind however that these defaults are for *all* posters, not just the we're creating here.  Important to keep in mind if you plan to development multiple posters.
+Therefore the above in essence says *unless I say otherwise, use this font name*.  Keep in mind however that these defaults are for *all* posters, not just the we're creating here.  Important to keep in mind if you plan to develop multiple posters.
 
 ### Birthday message
 
-The next bit of code in the **RegisterAreasOfInterest** builds up the *On Nov 12 it's your pitch birthday.  You've been playing football with us for 56 years!* part of the voucher.
+The next bit of code in the **RegisterAreasOfInterest** builds up the *"On Nov 12 it's your pitch birthday.  You've been playing football with us for 56 years!"* part of the voucher.
 
     // roughly number of years since they started playing 
     int years = (int)Math.Ceiling((DateTime.Now - this.Birthday).TotalDays / 365d);
@@ -89,11 +89,11 @@ Next up we get to the part where we start adding our *rules* for drawing on our 
         new Caption(base.GDI, "#hello", "Hi " + this.OfferFor + ",")
         .TopLeft(5, 65);
 
-This simply draws the *Hi Fred,* greeting on our voucher.  The **new Caption** part creates a new text asset for drawing text on an image (see [[the code overview|Code overview]] for more types of asset).
+This simply draws the *"Hi Fred,"* greeting on our voucher.  The **new Caption** part creates a new text asset for drawing text on an image (see [[the code overview|Code overview]] for more types of asset).
 
 The *base.GDI* tells the **Caption** class what object to use for drawing the caption (the **GDI** is a property of the **Builder** class which is used for drawing on your template).
 
-The **#hello** gives an identifier to the **Caption** we're adding onto the template.  This is not required, however can prove useful when trying to place where your **Caption** will appear on your template (see the info on **DrawGuides** in [code overview|[Code overview]] for further details).
+The **#hello** gives an identifier to the **Caption** we're adding onto the template.  This is not required, however can prove useful when trying to place where your **Caption** will appear on your template (see the info on **DrawGuides** in [code overview|Code overview]] for further details).
 
 Naturally the **"Hi " + this.OfferFor + ","** call sets the **Hi Fred,** text on the voucher.
 
@@ -113,15 +113,15 @@ Let's have a look at adding another type of asset, a [QR Code](http://en.wikiped
 
 We won't repeat the part we've already covered above (see more on the **GenerateQRCodeData** call below), only to say that the **.Scale(2)** call simply says we want to *scale up* the size of the image so it's more readable.  
 
-The **.Version(4)** call tells our [API](http://en.wikipedia.org/wiki/Application_programming_interface) what [version](http://en.wikipedia.org/wiki/QR_code#Data_capacity) QR code to output.  Here we're using version **4** which outputs an image **33x33** pixels in size.  As we have our scaling set to **2**, we should get an image of **66x66* in size on our voucher.
+The **.Version(4)** call tells our [API](http://en.wikipedia.org/wiki/Application_programming_interface) what [QR code version](http://en.wikipedia.org/wiki/QR_code#Data_capacity) to output.  Here we're using version **4** which outputs an image **33x33** pixels in size.  As we have our scaling set to **2**, we should get an image of **66x66** pixels in size on our voucher.
 
 ### Adding the rules
 
 Finally at the bottom of the **RegisterAreasOfInterest** method we add all the rules (the **Caption** and **QRCode** objects above) we've defined:
 
-   this.AreasOfInterest.Add(hello);
-   this.AreasOfInterest.Add(noticedYourBithday);
-   this.AreasOfInterest.Add(offer);
-   this.AreasOfInterest.Add(qrCode);
+    this.AreasOfInterest.Add(hello);
+    this.AreasOfInterest.Add(noticedYourBithday);
+    this.AreasOfInterest.Add(offer);
+    this.AreasOfInterest.Add(qrCode);
 
 The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[rendering our image|Poster-Creation-Walkthrough:-Part-2---Our-UI]].
