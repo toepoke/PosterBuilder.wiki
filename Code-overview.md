@@ -1,6 +1,6 @@
 The purpose of this page is to just give a brief run-down of the *PosterBuilder* project in the solution, outlining how it's constructed and works as this performs the grunt of the work.
 
-If you're only interested in creating your own poster, I suggest you look at the [[Walking through creating your own poster]] instead.  For those interested in the behind the scenes stuff, please download the source code, open the solution and follow along.
+If you're only interested in creating your own poster, I suggest you look at the [[Walking through creating your own poster|Poster-Creation-Walkthrough:-Part-1---Design-Rules]] instead.  For those interested in the behind the scenes stuff, please download the source code, open the solution and follow along.
 
 # Classes
 
