@@ -61,7 +61,7 @@ In the **Helpers.cs** file in the root of the **web** project in the solution ho
 
     resp.ContentType = PosterBuilder.ImgFormat.ToMimeType(outputFormat);
 
-We're nearing the end now, so we're starting to set-up the response that will be sent back to the browser.  Here we're telling the response object to set the correct [ContentType](http://msdn.microsoft.com/en-us/library/system.web.httpresponse.contenttype.aspx), note the call to our **ImgFormat** class which converts the **outputFormat** we've requested from the UI page into the correct content/mime type.  So an format of JPEG would give us a 
+We're nearing the end now, so we're starting to set-up the response that will be sent back to the browser.  Here we're telling the response object to set the correct [ContentType](http://msdn.microsoft.com/en-us/library/system.web.httpresponse.contenttype.aspx), note the call to our **ImgFormat** class which converts the **outputFormat** we've requested from the UI page into the correct content/mime type.  So a format of JPEG would give us a 
 [ContentType](http://msdn.microsoft.com/en-us/library/system.web.httpresponse.contenttype.aspx) of **image/jpeg**.
 
     resp.AddHeader("Content-Disposition", "attachment;filename=" + filename);
