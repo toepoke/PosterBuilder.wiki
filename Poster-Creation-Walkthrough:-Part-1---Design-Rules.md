@@ -33,17 +33,17 @@ The example poster exposes a few properties that will be set from the calling sa
 
 ### SpecialOffer
 
-The **SpecialOffer** property specifies what we're offering the recipient of the voucher.  In the image above this is the following wording: *In celebration, have a pitch at half price this week on us!*
+The **SpecialOffer** property specifies what we're offering the recipient of the voucher.  In the image above this is the following wording: *"In celebration, have a pitch at half price this week on us!"*
 
 ### OfferFor
 
-This is the name of the recipient of the voucher, in our sample image this is simply *Fred*.
+This is the name of the recipient of the voucher, in our sample image this is simply *"Fred"*.
 
 ### Birthday
 
 The **Birthday** property sets the [DateTime](http://msdn.microsoft.com/en-us/library/system.datetime.aspx) when the recipient first started booking their 5-a-side games with our fictional venue.  
 
-Later we'll use this to build the text *On Nov 12 it's your pitch birthday.  You've been playing football with us for 56 years!* on the voucher.
+Later we'll use this to build the text *"On Nov 12 it's your pitch birthday.  You've been playing football with us for 56 years!"* on the voucher.
 
 ### QRCodeData
 
