@@ -33,7 +33,7 @@ The example poster exposes a few properties that will be set from the calling sa
 
 ### SpecialOffer
 
-The **SpecialOffer** property specifies what the offer is we're offering the recipient of the voucher.  In the image above this is the following wording: *In celebration, have a pitch at half price this week on us!*
+The **SpecialOffer** property specifies what we're offering the recipient of the voucher.  In the image above this is the following wording: *In celebration, have a pitch at half price this week on us!*
 
 ### OfferFor
 
