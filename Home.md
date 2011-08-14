@@ -6,10 +6,16 @@ Where Posterbuilder comes in is we take a template image with the site branding,
 
 <table border="0" width="60%" style="style="float: right">
 <tr><td>
-  <img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/map-example-template.jpg" title="template image" />
+  <a href="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/large/map-example-template.jpg">
+    <img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/map-example-template.jpg"
+      title="template image" />
+  </a>
 </td>
 <td>
-<img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/map-example.png" title="personalised poster" />
+   <a href="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/large/map-example-rendered.png">
+     <img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/map-example-rendered.png"
+      title="personalised poster" />
+   </a>
 </td>
 </tr>
 
