@@ -19,8 +19,8 @@ I won't go into detail on the <strong>voucher-example.aspx</strong> page, there'
    </p>
   </td>
   <td width="30%">
-    <a href="http://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/small/ui.png?w=f2028887">
-     <img src="https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/large/ui.png?w=6230824a" title="Sample web page UI" />
+    <a href="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/small/ui.png">
+     <img src="http://dl.dropbox.com/u/1055915/blog/poster-builder/thumbnails/large/ui.png" title="Sample web page UI" />
     </a>
   </td>
  </tr>
