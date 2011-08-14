@@ -76,9 +76,9 @@ The **Caption** class is used to output some text onto the template image.  The 
 
 You can also specify how the text is displayed with the **Typeface** method (see above) to set the Font, colour and size.
 
-The **Caption** has two modes of operation.  The easiest method is to set the **TopLeft** and **Text** methods to say where the text will come out.  You can also set an **Area** through the **Rect** method.  This is only of use if you want to specify an area larger than the text you want to output because you want to align the text.
+The **Caption** has two modes of operation.  The easiest method is to set the **TopLeft** and **Text** methods to say where the text will come out.  
 
-For instance you may want three pieces of text output on your page, all centred in the middle.  To do this you would have specify three **Caption**s, each with the same width and set the **HorizontalAlignment** method to **Center**.
+You can also set an **Area** through the **Rect** method.  This is only of use if you want to specify an area larger than the text you want to output because you want to align the text.  For instance you may want three pieces of text output on your page, all centred in the middle.  To do this you would have specify three **Caption**s, each with the same width and set the **HorizontalAlignment** method to **Center**.
 
 ### Image
 
