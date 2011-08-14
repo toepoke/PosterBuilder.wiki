@@ -129,6 +129,6 @@ We have to encode the contents of the special offer to protect our webserver fro
  </tr>
 </table>
 
-Notice that in a *real* system we'd only pass the [identifier](http://en.wikipedia.org/wiki/Unique_key) of the user and build all the text on the server.  Here we're passing the data from our voucher example page in the query string so we can have a play around with the text, and see if change on our rendered image.
+Notice that in a *real* system we'd only pass the [identifier](http://en.wikipedia.org/wiki/Unique_key) of the user and build all the text on the server.  Here we're passing the data from our voucher example page in the query string so we can have a play around with the text, and see the changes on our rendered image.
 
 Now we've seen how the data in our webpage is being sent to our server, [[let's look at how this request is processed by the web server to finally render our voucher|Poster-Creation-Walkthrough:-Part-3----Rendering]].
