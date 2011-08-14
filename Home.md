@@ -1,6 +1,6 @@
 Posterbuilder is a little [C#] class library for creating dynamic images (e.g. posters) based on a given template.  
 
-As an example I have a little website [toepoke.co.uk](http://toepoke.co.uk) for organising 5-a-side football matches.  I use the poster builder to allow the user to download a poster they can put up at work asking people in they'd like to play as well.
+As an example I have a little website [toepoke.co.uk](http://toepoke.co.uk) for organising 5-a-side football matches.  I use the poster builder to allow the user to download a poster which they can put up at work asking people in they'd like to play as well.
 
 Where Posterbuilder comes in is we take a template image with the site branding, logo, etc and add text and images that are appropriate to the end-user account, giving a personalised poster.  
 
