@@ -126,6 +126,8 @@ Finally at the bottom of the **RegisterAreasOfInterest** method we add all the r
     this.AreasOfInterest.Add(offer);
     this.AreasOfInterest.Add(qrCode);
 
+These will store our *rules* until we come to render the image later on.
+
 ### GenerateQRCodeData method
 
 Earlier we outlined that the text in the QR code image was a little strange as it decodes to **ynX1nU**. The rational behind this is that you don't want to put something in plain text, e.g. **"Here's a 50% voucher for Fred"** as it would be quite straightforward for someone to build their own QR code to print out.
