@@ -126,16 +126,3 @@ Note that we don't have to mention a method or other entry point.  The entry poi
 ## Problems
 
 Hopefully we've covered everything with the **PosterBuilder** class library, but if you have any further questions or comments, please [send us a message](https://github.com/inbox/new/toepoke).
-
-
-
-
-
-
-
-
-
-
-
-
-
