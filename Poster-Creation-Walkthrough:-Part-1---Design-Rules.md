@@ -125,3 +125,33 @@ Finally at the bottom of the **RegisterAreasOfInterest** method we add all the r
     this.AreasOfInterest.Add(qrCode);
 
 The above simply stores the *rules* we've created at the top of the method.  Now we've created our *rules*, let's look at [[rendering our image|Poster-Creation-Walkthrough:-Part-2---Our-UI]].
+
+### GenerateQRCodeData method
+
+Earlier we outlined that the text in the QR code image was a little strange as it decodes to **ynX1nU**. The rational behind this is that you don't want to put something in plain text, e.g. **"Here's a 50% voucher for Fred"** as it would be quite straightforward for someone to build their own QR code to print out.
+
+To prevent this from happening we apply what's know as a [hash function](http://en.wikipedia.org/wiki/Hash_function) which is a one-way algorithm we can apply to our voucher content.  By one-way we mean we cannot convert **ynX1nU** back to what the original text was, we can only convert the voucher text to **ynX1nU**.  So how does this work?  Let's have a look at the 
+**GenerateQRCodeData** method.
+
+    public string GenerateQRCodeData() {
+      string salt = DateTime.Now.Ticks.ToString();                                   // **[1]**
+      string srcCode = this.OfferFor + salt;                                         // **[2]**
+      string hash = PosterBuilder.Helpers.ConversionHelpers.GetHashValue(srcCode);   // **[3]**
+
+      this.QRCodeData = hash.Substring(0, 6);                                        // **[4]**
+
+      return this.QRCodeData;                                                        
+    }
+
+Firstly we retrieve some semi-random piece of information which will force the content of our QR code to be unique (so if **Fred** downloads the same voucher multiple times, each QR code will be different).  
+
+Firstly **[1]** we're used the [DateTime.Ticks](http://msdn.microsoft.com/en-us/library/system.datetime.ticks.aspx) method, but you could employ your own algorithm.
+
+Next **[2]** we concatenate the **Ticks** to the **OfferFor** text.  We then call a helper method (**[3]**) in the solution to create the funny **ynX1nU** code.  This helper method employs an [SHA1](http://en.wikipedia.org/wiki/SHA-1) hash function, but again you could use a different one.
+
+Finally (**[4]**) we take the first **6** characters from the hash.  The actual hash returned is about 40 characters in length, but we want something short and sweet we can just show to the person at the 5-a-side venue.  
+
+There is a small risk we could end with a second person having the same voucher code, but this isn't an issue as we can verify the person with the voucher at our fictional 5-a-side venue.
+
+One final point to note is that the **QRCodeData** property is set with the code we have generated.  This is so your web application can save the generated code to a database (or some other persistent storage).  Remember the code will change each time it's generated and we need to know what was generated for when the voucher is presented at the venue (so we can verify we generated the voucher and it wasn't drawn by someone being naughty).
+
