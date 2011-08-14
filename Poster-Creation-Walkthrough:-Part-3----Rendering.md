@@ -59,18 +59,36 @@ The final statement in this method calls a *helper* method which will render the
 
 In the **Helpers.cs** file in the root of the **web** project in the solution holds a couple of methods that are used in all the sample posters.  Again we'll walk through this method.
 
-    string filename = BuildFilename(posterFilename, outputFormat);
+    resp.ContentType = PosterBuilder.ImgFormat.ToMimeType(outputFormat);
 
+We're nearing the end now, so we're starting to set-up the response that will be sent back to the browser.  Here we're telling the response object to set the correct [ContentType](http://msdn.microsoft.com/en-us/library/system.web.httpresponse.contenttype.aspx), note the call to our **ImgFormat** class which converts the **outputFormat** we've requested from the UI page into the correct content/mime type.  So an format of JPEG would give us a 
+[ContentType](http://msdn.microsoft.com/en-us/library/system.web.httpresponse.contenttype.aspx) of **image/jpeg**.
 
+    resp.AddHeader("Content-Disposition", "attachment;filename=" + filename);
 
+This next line tells the response to attach the given filename as an attachment.  This is only needed for when downloading the image using the **Download** button in the sample page.  For simplicity I've used the same function for the **Preview** and **Download** buttons.
 
+> If you implement the **PosterBuilder** on your own site to build images inside your pages (rather than downloading) you will want to exclude the **Content-Disposition** header setting above.
 
+    Bitmap bmp = pb.Render();
 
+If you recall from the [[RegisterAreasOfInterest method in part 1|Poster-Creation-Walkthrough:-Part-1---Design-Rules]] we created our *rules* for painting on our template image.  The call to **pb.Render()** calls into the library and now applies those *rules*, returning us a new [Bitmap](http://msdn.microsoft.com/en-us/library/system.drawing.bitmap.aspx) object.
 
+    using (Bitmap bitmap = pb.Render()) {
+      using (MemoryStream ms = new MemoryStream()) {
+        ImageFormat outFmt = PosterBuilder.ImgFormat.ToImageFormat(outputFormat);  // [1]
+        bmp.Save(ms, outFmt);                                                      // [2]
+        ms.WriteTo(resp.OutputStream);                                             // [3]
+      }
+    } 
 
+We now get to the final part of the process.  First **[1]** we convert the requested output type to the [ImageFormat](http://msdn.microsoft.com/en-us/library/system.drawing.imaging.imageformat.aspx) expected by the .NET framework (remember we only support a subset of these).  
 
+Next **[2]** we save the new [Bitmap](http://msdn.microsoft.com/en-us/library/system.drawing.bitmap.aspx) to a [MemoryStream](http://msdn.microsoft.com/en-us/library/system.io.memorystream.aspx) which as the name suggests saves the modified template in memory.  This avoids us having to save the resulting image to the local disk, which is a) much quicker, and b) avoids us hitting any permission issues on the webserver (which can be particularly painful on a [shared host](http://en.wikipedia.org/wiki/Shared_web_hosting_service).
 
+Finally **[3]** we write the image in the memory stream to the response object.  We will now see the final image at the right hand side of our test page.
 
+![Final preview image](https://dl-web.dropbox.com/get/Blog-Articles/poster-builder/thumbnails/large/final-preview.png?w=7428462a)
 
 ## HttpHandler configuration
 
@@ -105,6 +123,9 @@ Note that we don't have to mention a method or other entry point.  The entry poi
   </tr>
 </table>
 
+## Problems
+
+Hopefully we've covered everything with the **PosterBuilder** class library, but if you have any further questions or comments, please [send us a message](https://github.com/inbox/new/toepoke).
 
 
 
