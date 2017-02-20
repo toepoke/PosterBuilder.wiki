@@ -6,7 +6,7 @@ If you're only interested in creating your own poster, I suggest you look at the
 
 The full classes (minus some helpers) are as follows:
 
-<a href="../thumbnails/large/class-diagram.png"><img src="../thumbnails/small/class-diagram.png"></a>
+<a href="https://cdn.rawgit.com/toepoke/PosterBuilder/178248cf/thumbnails/large/map-example-rendered.png"><img src="https://cdn.rawgit.com/toepoke/PosterBuilder/178248cf/thumbnails/small/class-diagram.png"></a>
 
 ## Builder namespace
 
